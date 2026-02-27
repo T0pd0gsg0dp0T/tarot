@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arcana Drift</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Digital Tarot Reading</p>
+        <h1>Arcana Drift</h1>
+        <p class="lede">
+          Draw a spread, turn the cards, and read the drift between symbols and your question.
+        </p>
+      </header>
+
+      <section class="panel">
+        <div class="controls">
+          <label class="field">
+            <span>Focus Question</span>
+            <input id="question" type="text" maxlength="120" placeholder="What should I lean into this season?" />
+          </label>
+
+          <div class="spread-picker" id="spread-picker"></div>
+
+          <div class="actions">
+            <button id="draw" class="primary">Draw the Spread</button>
+            <button id="reset" class="ghost">Reset</button>
+          </div>
+        </div>
+
+        <div class="stage">
+          <div class="altar" id="altar"></div>
+        </div>
+      </section>
+
+      <section class="reading" id="reading">
+        <div class="reading-header">
+          <h2>Your Reading</h2>
+          <p id="reading-question">No question yet.</p>
+        </div>
+        <div class="reading-body" id="reading-body">
+          <p class="placeholder">Draw a spread to reveal the story.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Designed for reflection, not prediction.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
